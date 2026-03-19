@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Winker Killer</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #111;
+      color: white;
+    }
+    button {
+      padding: 10px;
+      margin: 5px;
+      font-size: 16px;
+    }
+    input {
+      padding: 8px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Winker Killer 👀</h1>
+
+<div id="setup">
+  <input id="nameInput" placeholder="Enter name">
+  <button onclick="addPlayer()">Add</button>
+  <ul id="playerList"></ul>
+  <button onclick="startGame()">Start Game</button>
+</div>
+
+<div id="game" style="display:none;">
+  <h2 id="turnText"></h2>
+  <button onclick="revealRole()">Tap to Reveal</button>
+  <h2 id="roleText"></h2>
+  <button onclick="nextPlayer()">Next Player</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
